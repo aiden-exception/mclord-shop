@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Mclord Tech &amp; Repair to book a laptop repair or reserve electronics parts.">
+  <title>Contact | Mclord Tech &amp; Repair</title>
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-top">
+    <div class="container top-row">
+      <a class="shop-mark" href="index.html">Mclord Tech &amp; Repair</a>
+      <button type="button" id="drawer-btn" class="drawer-btn" aria-expanded="false" aria-controls="nav-drawer">Menu</button>
+      <nav id="nav-drawer" class="nav-drawer" aria-label="Main navigation">
+        <ul class="nav-items">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="index.html#services">Services</a></li>
+          <li><a href="index.html#faq">FAQ</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="contact-hero">
+      <div class="container">
+        <p class="kicker">Book a repair or ask about stock</p>
+        <h1>Visit or message the shop</h1>
+        <p class="summary">Describe the issue with your laptop, board, or the parts you need. This is a demo form, so nothing is sent yet.</p>
+      </div>
+    </section>
+
+    <section class="contact-section">
+      <div class="container contact-split">
+        <form id="repair-form" class="repair-form" novalidate>
+          <h2>Send a repair inquiry</h2>
+          <div class="input-group">
+            <label for="customer-name">Your name</label>
+            <input type="text" id="customer-name" name="name" required minlength="2" placeholder="e.g. Kwame Mensah">
+          </div>
+          <div class="input-group">
+            <label for="customer-email">Email address</label>
+            <input type="email" id="customer-email" name="email" required placeholder="you@example.com">
+          </div>
+          <div class="input-group">
+            <label for="device-issue">Device or parts needed</label>
+            <textarea id="device-issue" name="message" rows="5" required minlength="10" placeholder="Tell us the model and what is wrong, or list the parts you want..."></textarea>
+          </div>
+          <button type="submit" class="cta-primary">Check &amp; submit</button>
+          <p id="inquiry-status" class="inquiry-status" role="status" aria-live="polite"></p>
+        </form>
+
+        <aside class="shop-card">
+          <h2>Shop details</h2>
+          <dl class="detail-rows">
+            <div class="detail-row">
+              <dt>Owner</dt>
+              <dd>Mclord Aiden</dd>
+            </div>
+            <div class="detail-row">
+              <dt>GitHub</dt>
+              <dd><a href="https://github.com/Mclord-Aiden" target="_blank" rel="noopener noreferrer">github.com/Mclord-Aiden</a></dd>
+            </div>
+            <div class="detail-row">
+              <dt>Location</dt>
+              <dd>Ayeduase Gate, KNUST, Kumasi</dd>
+            </div>
+            <div class="detail-row">
+              <dt>Hours</dt>
+              <dd>Mon–Fri 9:00 AM – 6:30 PM</dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-bottom">
+    <div class="container bottom-row">
+      <p>Mclord Tech &amp; Repair · Ayeduase, KNUST</p>
+      <p>Built with HTML, CSS and JavaScript</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

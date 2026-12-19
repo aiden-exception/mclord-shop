@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Mclord Tech &amp; Repair — local laptop repair, soldering, and electronics parts shop near KNUST.">
+  <title>Mclord Tech &amp; Repair | Local Hardware &amp; Electronics Shop</title>
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-top">
+    <div class="container top-row">
+      <a class="shop-mark" href="index.html">Mclord Tech &amp; Repair</a>
+      <button type="button" id="drawer-btn" class="drawer-btn" aria-expanded="false" aria-controls="nav-drawer">Menu</button>
+      <nav id="nav-drawer" class="nav-drawer" aria-label="Main navigation">
+        <ul class="nav-items">
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="banner">
+      <div class="container banner-grid">
+        <div class="banner-copy">
+          <p class="kicker">Local Hardware Shop · Ayeduase, KNUST</p>
+          <h1>Honest laptop repairs, board-level fixes, and student electronics parts.</h1>
+          <p class="summary">Run by Computer Engineering student Mclord Aiden. Bring in a slow laptop, a broken charging port, or pick up sensors and jumper wires for your lab project.</p>
+          <div class="banner-links">
+            <a class="cta-primary" href="#services">Browse services</a>
+            <a class="cta-secondary" href="contact.html">Book a repair</a>
+          </div>
+        </div>
+        <figure class="banner-frame">
+          <img src="images/hero-bench.webp" alt="Electronics repair workbench with soldering tools and multimeter" width="960" height="720">
+        </figure>
+      </div>
+    </section>
+
+    <section id="services" class="services-section">
+      <div class="container">
+        <div class="section-intro">
+          <p class="kicker">What we do</p>
+          <h2>Shop services and parts</h2>
+        </div>
+        <div class="service-grid">
+          <article class="service-card">
+            <img src="images/service-laptop.webp" alt="Laptop screen and SSD upgrade service" width="800" height="600">
+            <div class="service-body">
+              <span class="badge">Diagnostics &amp; Upgrades</span>
+              <h3>Laptop Tune-Up &amp; SSD</h3>
+              <p>RAM and SSD upgrades, thermal paste replacement, OS reinstalls, and battery swaps with clear pricing before any work starts.</p>
+            </div>
+          </article>
+          <article class="service-card">
+            <img src="images/service-pcb.webp" alt="Soldering iron and circuit board repair" width="800" height="600">
+            <div class="service-body">
+              <span class="badge">Micro-Soldering</span>
+              <h3>PCB &amp; Port Repair</h3>
+              <p>Loose USB-C charging ports, broken traces, and power jack replacements tested under a bench microscope.</p>
+            </div>
+          </article>
+          <article class="service-card">
+            <img src="images/service-parts.webp" alt="Arduino boards, breadboards, and sensor modules" width="800" height="600">
+            <div class="service-body">
+              <span class="badge">Student Lab Stock</span>
+              <h3>Components &amp; Kits</h3>
+              <p>Arduino Uno, ESP32, breadboards, resistors, and ultrasonic sensors stocked locally so you do not have to wait for shipping.</p>
+            </div>
+          </article>
+          <article class="service-card">
+            <img src="images/service-desktop.webp" alt="Technician assembling a desktop workstation PC" width="800" height="600">
+            <div class="service-body">
+              <span class="badge">Custom Builds</span>
+              <h3>Desktop &amp; Lab Setups</h3>
+              <p>Part selection, assembly, and cable management for engineering workstations, plus quick troubleshooting when a build will not POST.</p>
+              <p class="turnaround">Typical turnaround: 24 to 48 hours</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="shop-info">
+      <div class="container info-grid">
+        <div class="info-story">
+          <p class="kicker">About the shop</p>
+          <h2>Built out of a Computer Engineering workbench</h2>
+          <p>I started Mclord Tech &amp; Repair after fixing classmates' laptops and helping first-year students wire up their lab boards. Every repair is explained in plain language, and you only pay once you see the device working.</p>
+        </div>
+        <aside class="hours-card" aria-label="Shop hours and location">
+          <h3>Opening hours</h3>
+          <dl class="hours-list">
+            <div class="hours-row">
+              <dt>Mon – Fri</dt>
+              <dd>9:00 AM – 6:30 PM</dd>
+            </div>
+            <div class="hours-row">
+              <dt>Saturday</dt>
+              <dd>10:00 AM – 4:00 PM</dd>
+            </div>
+            <div class="hours-row">
+              <dt>Sunday</dt>
+              <dd>Closed</dd>
+            </div>
+            <div class="hours-row">
+              <dt>Location</dt>
+              <dd>Ayeduase Gate, Kumasi</dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <section id="faq" class="faq-section">
+      <div class="container">
+        <div class="section-intro">
+          <p class="kicker">Common questions</p>
+          <h2>Before you drop off a device</h2>
+        </div>
+        <div class="faq-list">
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>How long does a standard diagnostic take?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel" hidden>
+              <p>Most laptop and phone checks are finished the same day. If a board needs overnight testing, we message you before closing.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Do you charge if the device cannot be fixed?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel" hidden>
+              <p>No. Basic diagnostics are free, and you only pay when you approve a repair quote and the fix is confirmed.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Can I reserve Arduino or sensor parts for pickup?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel" hidden>
+              <p>Yes. Send a message on the contact page with the parts you need and we will set them aside for same-day pickup.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="closing-cta">
+      <div class="container closing-box">
+        <div>
+          <h2>Need a repair or a spare part today?</h2>
+          <p>Tell us what device you have or which components you are looking for.</p>
+        </div>
+        <a class="cta-primary" href="contact.html">Go to contact page</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-bottom">
+    <div class="container bottom-row">
+      <p>Mclord Tech &amp; Repair · Ayeduase, KNUST</p>
+      <p>Built with HTML, CSS and JavaScript</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
